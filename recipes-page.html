@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="recipes.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="mobile-navbar-icon hidden">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <div class="mobile-navbar hidden">
+        <ul class="mobile_nav-links">
+          <li class="mobile_link"><a href="">Home</a></li>
+          <li class="mobile_link"><a href="">About</a></li>
+          <li class="mobile_link"><a href="">Recipes</a></li>
+        </ul>
+      </div>
+      <nav>
+        <div class="logo-img">
+          <img src="healthy-food-logo-inspiration-vector-40079652.avif" alt="" />
+          <h2>Healthy Recipe Finder</h2>
+        </div>
+        <div class="nav_links">
+          <ul class="nav_link-list">
+            <li class="nav_link"><a href="index.html">Home</a></li>
+          </ul>
+        </div>
+        <div class="browse-button">
+          <button class="favourites-bar">Favourites</button>
+        </div>
+      </nav>
+    </div>
+    <div class="main-container-reciepes">
+      <div class="search-container">
+        <div class="header-search">
+          <h1>Find Your Perfect Recipe</h1>
+        </div>
+        <form action="">
+          <div class="search-row">
+            <input
+              type="text"
+              name=""
+              id="search"
+              placeholder="Search for recipes(e.g., chicken, pasta)..."
+            />
+            <div class="search-btn">
+              <button class="searchBtn" type="submit">Search</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="filter">
+          <button class="filter-btn" data-category="Seafood">Seafood</button>
+          <button class="filter-btn" data-category="Dessert">Dessert</button>
+          <button class="filter-btn" data-category="Beef">Beef</button>
+          <button class="filter-btn" data-category="Chicken">Chicken</button>
+        </div>
+      </div>
+      <div class="container-header">
+        <h1>Popular Recipes</h1>
+      </div>
+      <div class="left-sidebar hidden">
+        <div class="sidebar-header">
+          <h1>Favorites</h1>
+        </div>
+        <ul class="favorites-container">
+          <!-- <div class="favorite-item">
+            <img src="recipe-image-url.jpg" alt="Recipe name" />
+            <div class="favorite-info">
+              <h4>Recipe Name</h4>
+              <button class="remove-btn">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          </div> -->
+        </ul>
+      </div>
+      <div class="recipes-container">
+        <div class="text_error hidden">
+          <p>Failed to load recipes. Please try again.</p>
+        </div>
+        <!-- <div class="recipe-card">
+          <img src="" class="recipe-img" alt="" />
+          <div class="recipe-content">
+            <div class="recipe-header">
+              <h3>Chicken Curry</h3>
+            </div>
+            <div class="recipe-category">
+              <span class="category-recipe">Chicken</span>
+            </div>
+            <div class="recipe-country">
+              <p>Indian</p>
+            </div>
+            <div class="recipe-description">
+              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus, laborum?</p>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </div>
+  </body>
+  <div class="modal-overlay hidden" id="modal-overlay">
+    <div class="modal-content">
+      <button class="close-modal"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-body">
+        <img src="" alt="" class="modal-image" id="modal-image" />
+        <div class="modal-details">
+          <h2 id="modal-title"></h2>
+          <div class="modal-tags">
+            <span class="modal-category" id="modal-category"></span>
+            <span class="modal-area" id="modal-area"></span>
+          </div>
+          <div class="modal-ingredients">
+            <h3>Ingredients</h3>
+            <ul id="ingredients-list"></ul>
+          </div>
+          <div class="modal-instructions">
+            <h3>Instructions</h3>
+            <p id="instructions-text"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="recipes.js"></script>
+</html>
